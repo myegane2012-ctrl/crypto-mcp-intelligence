@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>Crypto MCP Intelligence</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#071426;color:#eaf1ff;
+ font-family:Tahoma,Arial,sans-serif;
+}
+header{
+ padding:25px 18px;
+ background:linear-gradient(130deg,#102b4b,#071426);
+ border-bottom:1px solid #24415e;
+}
+h1{font-size:23px;color:#e9c66c;margin:0 0 9px}
+.sub{color:#91a9c5;font-size:12px}
+.container{padding:16px;max-width:900px;margin:auto}
+.status{
+ padding:13px;border:1px solid #735f35;
+ background:#292719;border-radius:12px;
+ color:#f0d58b;font-size:13px;
+}
+h2{font-size:16px;margin:25px 0 13px}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;
+}
+.card{
+ background:#10233a;border:1px solid #203c59;
+ border-radius:13px;padding:15px;
+}
+.label{font-size:12px;color:#91a9c5}
+.value{font-size:19px;font-weight:bold;margin-top:12px}
+.muted{font-size:11px;color:#91a9c5;margin-top:8px}
+.blue{color:#70c8ff}
+.gold{color:#e9c66c}
+.panel{
+ background:#10233a;border:1px solid #203c59;
+ border-radius:13px;padding:16px;margin-top:12px;
+}
+select{
+ background:#172f49;color:white;border:1px solid #45617c;
+ border-radius:8px;padding:10px;width:100%;margin-top:10px;
+}
+button{
+ background:#d8b65f;color:#071426;border:0;
+ padding:12px;border-radius:9px;font-weight:bold;
+ width:100%;margin-top:12px;
+}
+footer{text-align:center;color:#718ba8;font-size:11px;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>✦ CRYPTO MCP INTELLIGENCE</h1>
+<div class="sub">Advanced Digital Asset Monitoring System</div>
+</header>
+
+<main class="container">
+
+<div class="status">
+● وضعیت سیستم: در انتظار اتصال به منابع داده
+</div>
+
+<h2>نمای کلی بازار</h2>
+
+<div class="grid">
+<div class="card">
+<div class="label">Bitcoin (BTC)</div>
+<div class="value gold">-- USD</div>
+<div class="muted">داده هنوز متصل نشده</div>
+</div>
+
+<div class="card">
+<div class="label">Ethereum (ETH)</div>
+<div class="value blue">-- USD</div>
+<div class="muted">داده هنوز متصل نشده</div>
+</div>
+
+<div class="card">
+<div class="label">Market Volume</div>
+<div class="value">--</div>
+<div class="muted">حجم معاملات</div>
+</div>
+
+<div class="card">
+<div class="label">Market Dominance</div>
+<div class="value">--</div>
+<div class="muted">دامیننس بیت‌کوین</div>
+</div>
+</div>
+
+<h2>موتورهای تحلیل هوشمند</h2>
+
+<div class="panel">
+<strong class="gold">01 | Order Flow</strong>
+<p class="muted">تحلیل جریان سفارشات و فشار خرید و فروش</p>
+</div>
+
+<div class="panel">
+<strong class="blue">02 | Machine Learning</strong>
+<p class="muted">شناسایی الگوها و تحلیل احتمالات بازار</p>
+</div>
+
+<div class="panel">
+<strong class="gold">03 | On-Chain Intelligence</strong>
+<p class="muted">بررسی جریان ورود و خروج دارایی‌ها</p>
+</div>
+
+<div class="panel">
+<strong class="blue">04 | Derivatives Analytics</strong>
+<p class="muted">بررسی Funding Rate، Open Interest و Liquidations</p>
+</div>
+
+<h2>تنظیمات تحلیل چندتایم‌فریمی</h2>
+<div class="panel">
+<label>انتخاب تایم‌فریم</label>
+<select id="timeframe">
+<option>15 Minutes</option>
+<option>1 Hour</option>
+<option>4 Hours</option>
+<option>1 Day</option>
+</select>
+
+<label style="display:block;margin-top:18px">دارایی مورد بررسی</label>
+<select id="asset">
+<option>BTCUSDT</option>
+<option>ETHUSDT</option>
+<option>SOLUSDT</option>
+<option>BNBUSDT</option>
+</select>
+
+<button onclick="showSelection()">انتخاب تنظیمات تحلیل</button>
+<p id="selection" class="muted">هنوز تحلیلی اجرا نشده است.</p>
+</div>
+
+<footer>
+CRYPTO MCP INTELLIGENCE<br>
+Monitoring Dashboard | Version 1.0
+</footer>
+
+</main>
+
+<script>
+function showSelection(){
+ const asset=document.getElementById('asset').value;
+ const tf=document.getElementById('timeframe').value;
+ document.getElementById('selection').textContent=
+ 'انتخاب شد: '+asset+' | '+tf+
+ ' — موتور تحلیل هنوز به داده متصل نیست.';
+}
+</script>
+
+</body>
+</html>
